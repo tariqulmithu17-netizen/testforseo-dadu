@@ -1,0 +1,21 @@
+White Local SEO UK routing audit
+===============================
+HTML pages: 46
+Public routes: 46
+Internal page links checked: 1951
+Broken internal links: 0
+Routing violations: 0
+Generated UK location child pages: 8
+Generated industry child pages: 22
+
+Checks passed when Routing violations is 0:
+- No internal anchor exposes index.html
+- No internal page URL exposes .html
+- Internal page links are root-relative
+- Folder URLs use trailing slashes
+- Every internal page URL maps to a physical index.html file
+- Canonical and og:url paths use clean public routes
+- Breadcrumb schema uses clean public routes
+- Sitemap routes match generated HTML routes
+
+Important: replace {{SITE_ROOT}} with the deployed satellite origin before deployment.
